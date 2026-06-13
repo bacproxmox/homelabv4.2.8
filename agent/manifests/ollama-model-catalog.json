@@ -1,0 +1,61 @@
+{
+  "models": [
+    {
+      "name": "qwen3.6:27b",
+      "family": "qwen3.6",
+      "sizeLabel": "large",
+      "sourceUrl": "https://ollama.com/library/qwen3.6",
+      "tags": ["creator", "text", "coding"]
+    },
+    {
+      "name": "qwen3.6:35b",
+      "family": "qwen3.6",
+      "sizeLabel": "very large",
+      "sourceUrl": "https://ollama.com/library/qwen3.6",
+      "tags": ["creator", "text", "coding"]
+    },
+    {
+      "name": "llama3.2-vision:90b",
+      "family": "llama3.2-vision",
+      "sizeLabel": "huge",
+      "sourceUrl": "https://ollama.com/library/llama3.2-vision%3A90b",
+      "tags": ["creator", "vision", "heavy"]
+    },
+    {
+      "name": "llama3.1:8b",
+      "family": "llama3.1",
+      "sizeLabel": "standard",
+      "sourceUrl": "https://ollama.com/library/llama3.1",
+      "tags": ["default", "text"]
+    },
+    {
+      "name": "qwen2.5-coder:7b",
+      "family": "qwen2.5-coder",
+      "sizeLabel": "standard",
+      "sourceUrl": "https://ollama.com/library/qwen2.5-coder",
+      "tags": ["default", "coding"]
+    },
+    {
+      "name": "nomic-embed-text",
+      "family": "nomic-embed-text",
+      "sizeLabel": "embedding",
+      "sourceUrl": "https://ollama.com/library/nomic-embed-text",
+      "tags": ["default", "embedding"]
+    }
+  ],
+  "packs": [
+    {
+      "id": "bacmaster-ai-creator-full",
+      "title": "Bacmaster's AI Creator",
+      "description": "Full Creator model set used by Bacmaster's AI Creator workflows.",
+      "models": ["qwen3.6:27b", "qwen3.6:35b", "llama3.2-vision:90b"],
+      "warning": "Includes a very large 90B vision model. Expect long download time, high disk usage and high RAM pressure."
+    },
+    {
+      "id": "homelab-default",
+      "title": "Homelab Default",
+      "description": "Default lightweight Homelab Ollama model set.",
+      "models": ["llama3.1:8b", "qwen2.5-coder:7b", "nomic-embed-text"]
+    }
+  ]
+}
